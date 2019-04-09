@@ -1,1 +1,1 @@
-Welcome to the smith-calc wiki!
+Welcome to the SmithCalc wiki!
