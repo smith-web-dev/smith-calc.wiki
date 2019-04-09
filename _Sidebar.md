@@ -6,3 +6,5 @@
   * [[Roll Length]]
   * [[Snowplow Blade Weight]]
   * [[Square Footage]]
+* [[Terms of Service]]
+* [[Privacy Policy]]
